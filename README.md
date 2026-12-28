@@ -16,5 +16,5 @@ Lab task 2(i)<br>Lab Task 2(ii)
 
 Lab Task 3 <br> Lab Task 4(i) <br> Lab Task 4(ii) <br> Lab Task 5 <br> Lab Task 6
 
-The following lines are locally<br>
+The following lines were added locally<br>
 ##So after about 12 weeks I have learned the basics on how to operate a computer and the programs present in it. <br>Snap programming was my favourite as I believe visual aids always help make learning faster. 
